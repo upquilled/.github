@@ -2,8 +2,8 @@ HELLO! This is the github organizatin profile of **upquilled**
 
 Our lovely members:
 
-- [flake](https://github.com/svntythsnd) ([@svntythsnd](discord://-/users/1079082634921136218) on discord)
-- [twixers](https://github.com/twixers) ([@ribulet.real](discord://-/users/1079082634921136218) on discord)
+- [flake](https://github.com/svntythsnd) ([@svntythsnd](https://discord.com/users/1079082634921136218) on discord)
+- [twixers](https://github.com/twixers) ([@ribulet.real](https://discord.com/users/1079082634921136218) on discord)
 
 We make Rain World mods.
 ---
