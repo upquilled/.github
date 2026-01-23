@@ -12,7 +12,7 @@ We make Rain World mods.
 
 ### Contributions
 - [Derelict installation](https://steamcommunity.com/sharedfiles/filedetails/?id=3650821893) (?:3650821893)
-- - flake made the threat theme
+  - flake made the threat theme
 
 ### In-Development
 - [Local Terminus](https://steamcommunity.com/sharedfiles/filedetails/?id=3557599063) (uql.terminus:3557599063) ([repo...](https://github.com/upquilled/uql-terminus))
