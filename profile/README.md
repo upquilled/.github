@@ -4,6 +4,7 @@ Our lovely members:
 
 - [flake](https://github.com/svntythsnd) ([@svntythsnd](https://discord.com/users/1079082634921136218) on discord)
 - [twixers](https://github.com/twixers) ([@ribulet.real](https://discord.com/users/1079082634921136218) on discord)
+- [pebsi](https://github.com/dietpebsi) ([@dietpebsi](https://discord.com/users/846438167120183317) on discord)
 
 We make Rain World mods.
 ---
